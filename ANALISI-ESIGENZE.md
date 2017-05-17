@@ -6,3 +6,6 @@ Questa fase genera un OFFERTA (preventivo), a seconda del progetto e della modal
 Nell' OFFERTA c'e' un riassunto di tutte le informazioni che sono state prodotte nelle varie sotto-fasi e il prezzo che si intende far pagare per il lavoro.
 
 # SPECIFICHE ESTERNE
+* Una connessione internet che permetta la regolare visualizzazione del sito
+* 
+* 
