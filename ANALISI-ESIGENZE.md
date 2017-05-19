@@ -7,5 +7,5 @@ Nell' OFFERTA c'e' un riassunto di tutte le informazioni che sono state prodotte
 
 # SPECIFICHE ESTERNE
 * Una connessione internet che permetta la regolare visualizzazione del sito
-* 
-* 
+* Un dispositivo che permetta la navigazione su internet
+* Il link del sito 
