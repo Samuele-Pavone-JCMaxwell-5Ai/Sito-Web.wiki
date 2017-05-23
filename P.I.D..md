@@ -6,3 +6,5 @@ Saranno descritti nei prossimi capitoli gli obiettivi del progetto, l' ambito in
 Si proseguirà quindi con la gestione delle attività, con le tempistiche di svolgimento,la stima e l'allocazione delle risorse e i metodi di controllo previsti.
 
 ## Obiettivi
+Il progetto di cui si occupa questo elaborato è la progettazione e lo sviluppo di un sito web divulgativo mediante l'uso di vari editor di testo e il software xampp. 
+Lo scopo di tale servizio è quello di fornire al cliente, che accede sul suddetto sito, un modo comodo e facile per trovare informazioni e comprare il pellet desiderato.
