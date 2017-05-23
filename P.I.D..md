@@ -8,3 +8,6 @@ Si proseguirà quindi con la gestione delle attività, con le tempistiche di svo
 ## Obiettivi
 Il progetto di cui si occupa questo elaborato è la progettazione e lo sviluppo di un sito web divulgativo mediante l'uso di vari editor di testo e il software xampp. 
 Lo scopo di tale servizio è quello di fornire al cliente, che accede sul suddetto sito, un modo comodo e facile per trovare informazioni e comprare il pellet desiderato.
+Il progetto deriva dalla richiesta di un cliente che vuole avere un sito ottimizzato sul pellet che produce, e che possa essere acquistato facilmente online.
+
+## Risorse e Vincoli
