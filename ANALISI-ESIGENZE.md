@@ -9,3 +9,8 @@ Nell' OFFERTA c'e' un riassunto di tutte le informazioni che sono state prodotte
 * Una connessione internet che permetta la regolare visualizzazione del sito
 * Un dispositivo che permetta la navigazione su internet
 * Il link del sito 
+
+# SPECIFICHE INTERNE
+* Uso di Notepad++ per lo sviluppo del sito 
+* Utilizzo di DB per permettere la gestione degli utenti
+* Connessione internet per poter testare il funzionamento del sito
