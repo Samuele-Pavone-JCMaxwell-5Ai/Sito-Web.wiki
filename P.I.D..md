@@ -11,3 +11,14 @@ Lo scopo di tale servizio è quello di fornire al cliente, che accede sul suddet
 Il progetto deriva dalla richiesta di un cliente che vuole avere un sito ottimizzato sul pellet che produce, e che possa essere acquistato facilmente online.
 
 ## Risorse e Vincoli
+Per la realizzazione del progetto è previsto dal management un vincolo a livello di risorse umane quantificabile in 3 figure professionali: il project manager, l'analista, il tecnico sviluppatore software e il team di supporto. 
+All'interno di questo progetto, un team manager svolgerà entrambi i ruoli di analista e di tecnico sviluppatore.
+
+##Stakeholder
+Rilevare gli stakeholder è l'elemento fondamentale per poter approcciare il problema del rilevamento dei requisiti perchè non è solo l'utilizzatore finale che viene influenzato dall'introduzione di una nuova tecnologia. 
+Lo stakeholder è una persona, un gruppo, un ente ecc. che è interessata al successo o al fallimento del progetto. 
+Possiamo distinguere tra 
+•Stakeholder primari : chi effettivamente usa il sistema (utenti finali) 
+• Stakeholder secondari: chi è influenzato direttamente dal successo o dal fallimento del progetto ( Project manager,persone coinvolte nella progettazione e manutenzione del sistema; interessate per esempio ad una riduzione dei tempi di lavoro). 
+Lo scopo della progettazione sarà quello di soddisfare il maggior numero possibile degli interessati e nel caso si presentassero situazioni di conflitto si darà priorità agli stakeholder di ordine più elevato. 
+
