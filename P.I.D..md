@@ -23,3 +23,13 @@ Possiamo distinguere tra
 Lo scopo della progettazione sarà quello di soddisfare il maggior numero possibile degli interessati e nel caso si presentassero situazioni di conflitto si darà priorità agli stakeholder di ordine più elevato. 
 
 Sono individuati per tale progetto come Stakeholder primari i proprietari dell'azienda che richiedono l'uso di questo sito web; come stakeholder secondari il project manager, l'analista, il tecnico sviluppatore software, identificati con Samuele Pavone e Simone Ruzzier.
+
+## Procedure e Metodi
+E' stato scelto come metodo di progetto e sviluppo del sistema, il modello definito "A Cascata".
+In tale modello lo sviluppo è strutturato in fasi sequenziali, gli output di ognuna delle quali è l'input per la successiva; ogni fase è opportunamente documentata .
+Si inizierà con la fase di avvio che, attraverso l'individuazione e la definizione dei requisiti richiesti dal cliente, si tradurrà nel project charter.
+A partire da quest'ultima si inizierà con l'analisi dei requisiti interni ed esterni e dell'architettura di alto livello. Successivamente si progetterà l'architettura logica e fisica del sistema e quindi si realizzerà il codice e l'effettuazione dei test di collaudo nelle fasi di Implementazione e Collaudo.
+Il ciclo prosegue con la fase di Rilascio in cui si installerà il sistema funzionante e si concluderà con la Revisione Finale,in cui ci sarà la chiusura amministrativa, la valutazione dei risultati e dell'esperienza maturata.
+L'Analisi è incentrata sulla WBS (WORK BREAKDOWN STRUCTURE) con annessa WBS table e costing della wbs, dalla quale si svilupperà la valutazione del progetto in termini economici.
+La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di Gantt, sarà inoltre utilizzato il metodo PERT(Program Evaluation and Review Technique) per la definizione dei legami logici tra le attività.
+Il progetto si riterrà concluso con la presentazione alla commissione d'esame. Il sito sarà già disponibile per l'azienda appena terminato l'esame di maturità.
