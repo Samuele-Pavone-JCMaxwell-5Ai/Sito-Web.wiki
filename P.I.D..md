@@ -33,3 +33,15 @@ Il ciclo prosegue con la fase di Rilascio in cui si installerà il sistema funzi
 L'Analisi è incentrata sulla WBS (WORK BREAKDOWN STRUCTURE) con annessa WBS table e costing della wbs, dalla quale si svilupperà la valutazione del progetto in termini economici.
 La pianificazione sarà effettuata a partire dall'analisi del percorso del cammino critico, costruendo il diagramma di Gantt, sarà inoltre utilizzato il metodo PERT(Program Evaluation and Review Technique) per la definizione dei legami logici tra le attività.
 Il progetto si riterrà concluso con la presentazione alla commissione d'esame. Il sito sarà già disponibile per l'azienda appena terminato l'esame di maturità.
+
+## Valutazione economica
+
+## Controllo
+Data la natura "sequenziale" del progetto, si è deciso di attuare un controllo in corrispondenza della conclusione delle fasi principali: saranno previsti tre "Milestone" per il controllo dello stato avanzamento dei lavori, alla fine delle fasi di Analisi, Progettazione, Installazione.
+
+C'è da considerare che il numero ristretto delle risorse umane in gioco ci mette nelle condizioni di attuare controllo abbastanza stretto.
+
+## Conclusioni
+Il documento presentato mira ad analizzare e chiarire meglio la natura e le caratteristiche del progetto.
+Sono stati valutati diversi aspetti con diversi strumenti in maniera da fornire informazione importante per poter condurre a termine con successo il progetto, cioè di realizzarne gli obiettivi richiesti.
+Tuttavia per gli aspetti non trattati e per le eventuali situazioni di rischio non valutate, è il Project Manager che cercherà di risolvere i problemi eventualmente riscontrati.
