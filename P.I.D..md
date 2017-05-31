@@ -35,6 +35,7 @@ La pianificazione sarà effettuata a partire dall'analisi del percorso del cammi
 Il progetto si riterrà concluso con la presentazione alla commissione d'esame. Il sito sarà già disponibile per l'azienda appena terminato l'esame di maturità.
 
 ## Valutazione economica
+Il progetto ha una durata prevista di 3 mesi lavorativi con inizio il 16/01/2017 e termine il 31/05/2017 ed un costo complessivo di  .
 
 ## Controllo
 Data la natura "sequenziale" del progetto, si è deciso di attuare un controllo in corrispondenza della conclusione delle fasi principali: saranno previsti tre "Milestone" per il controllo dello stato avanzamento dei lavori, alla fine delle fasi di Analisi, Progettazione, Installazione.
