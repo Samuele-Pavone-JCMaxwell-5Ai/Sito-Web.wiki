@@ -15,3 +15,5 @@ In questa pagina il cliente può acquistare il prodotto che desidera tramite il 
 
 ## Contatti
 In questa pagina vengono visualizzati i vari tipi di contatto dell'azienda per eventuali informazioni da richiedere.
+
+_L'immagine relativa all'architettura di dettaglio si trova nella dispensa del progetto_.
