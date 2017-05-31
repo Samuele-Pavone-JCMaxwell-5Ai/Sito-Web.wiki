@@ -11,3 +11,5 @@ L'architettura del sito è composta da elementi visibili:
 2. Dei bottoni, necessari ad effettuare una scelta, e a muoversi nel sito
 3. Degli elementi che permetteranno l'invio di mail all'amministratore
 4. Il database presente nell'area per il login
+
+_L'immagine relativa all'architettura di alto livello si trova nella dispensa del progetto_.
