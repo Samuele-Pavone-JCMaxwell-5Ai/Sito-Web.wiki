@@ -13,5 +13,4 @@ L'architettura del sito è composta da elementi visibili:
 4. Il database presente nell'area per il login
 
 
-_L'immagine relativa all'architettura di alto livello si trova nella dispensa del progetto_.
 ![](https://github.com/Samuele-Pavone-JCMaxwell-5Ai/Sito-Web/blob/master/20170529_183520.jpg)
