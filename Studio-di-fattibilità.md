@@ -2,5 +2,5 @@
 
 ## GANTT
 
-## Matrice della responsabilità 
+
 
