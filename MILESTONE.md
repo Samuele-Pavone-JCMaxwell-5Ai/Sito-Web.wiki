@@ -4,4 +4,4 @@
 3. REALIZZAZIONE --> CODICE
 4. COLLAUDO & TEST (verifica requisiti) --> DOCUMENTO di COLLAUDO, appovazione cliente
 5. RILASCIO --> Installazione nell'ambiente utente, Manuale utente & gestore
-6. MANUTENZIONE
+
