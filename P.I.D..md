@@ -11,7 +11,7 @@ Lo scopo di tale servizio è quello di fornire al cliente, che accede sul suddet
 Il progetto deriva dalla richiesta di un cliente che vuole avere un sito ottimizzato sul pellet che produce, e che possa essere acquistato facilmente online.
 
 ## Risorse e Vincoli
-Per la realizzazione del progetto è previsto dal management un vincolo a livello di risorse umane quantificabile in 3 figure professionali: il project manager, l'analista, il tecnico sviluppatore software e il team di supporto. 
+Per la realizzazione del progetto è previsto dal management un vincolo a livello di risorse umane quantificabile in 3 figure professionali: il project manager, l'analista, il tecnico sviluppatore. 
 All'interno di questo progetto, un team manager svolgerà entrambi i ruoli di analista e di tecnico sviluppatore.
 
 ## Stakeholder
