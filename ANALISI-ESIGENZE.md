@@ -6,9 +6,12 @@ Questa fase genera un OFFERTA (preventivo), a seconda del progetto e della modal
 Nell' OFFERTA c'e' un riassunto di tutte le informazioni che sono state prodotte nelle varie sotto-fasi e il prezzo che si intende far pagare per il lavoro.
 
 # SPECIFICHE ESTERNE
-* Una connessione internet che permetta la regolare visualizzazione del sito
-* Un dispositivo che permetta la navigazione su internet
-* Il link del sito 
+In questa sotto-fase vengono analizzate le esigenze del cliente e del cliente finale.
+* Una pagina con Login/Registrazione
+* Una pagina che fornisca informazioni sull'azienda
+* Una pagina che fornisca le informazioni sul pellet
+* Una pagina che permette di acquistare il pellet 
+* Una pagina che permette di visualizzare i tuoi dati e gli acquisti fatti sul sito
 
 # SPECIFICHE INTERNE
 * Uso di Notepad++ per lo sviluppo del sito 
